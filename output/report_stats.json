@@ -1,0 +1,91 @@
+{
+  "run_metadata": {
+    "run_id": "035c83dc",
+    "target_url": "https://www.linkedin.com/feed/",
+    "started_at_utc": "2026-12-30T05:33:40.033494+00:00",
+    "finished_at_utc": "2026-12-30T05:39:07.034792+00:00",
+    "detector_name": "local",
+    "min_words_threshold": 45,
+    "ai_score_threshold": 0.5,
+    "burst_window_seconds": 300,
+    "burst_min_comments": 3
+  },
+  "posts": {
+    "breakdown": {
+      "total": 100,
+      "classified": 94,
+      "ai_count": 49,
+      "human_count": 45,
+      "too_short_count": 6,
+      "error_count": 0,
+      "ai_pct_of_classified": 52.13,
+      "human_pct_of_classified": 47.87
+    },
+    "ai_probability_stats": {
+      "count": 94,
+      "mean": 0.518,
+      "median": 0.585,
+      "std": 0.413,
+      "p25": 0.0566,
+      "p75": 0.9895
+    }
+  },
+  "comments": {
+    "breakdown": {
+      "total": 0,
+      "classified": 0,
+      "ai_count": 0,
+      "human_count": 0,
+      "too_short_count": 0,
+      "error_count": 0,
+      "ai_pct_of_classified": 0.0,
+      "human_pct_of_classified": 0.0
+    },
+    "ai_probability_stats": {
+      "count": 0,
+      "mean": null,
+      "median": null,
+      "std": null,
+      "p25": null,
+      "p75": null
+    }
+  },
+  "bot_to_bot_matrix": {
+    "counts": {
+      "ai_comment_on_ai_post": 0,
+      "ai_comment_on_human_post": 0,
+      "human_comment_on_ai_post": 0,
+      "human_comment_on_human_post": 0
+    },
+    "percentages": {
+      "ai_comment_on_ai_post": 0.0,
+      "ai_comment_on_human_post": 0.0,
+      "human_comment_on_ai_post": 0.0,
+      "human_comment_on_human_post": 0.0
+    },
+    "total_paired": 0
+  },
+  "temporal_behavior": {
+    "reply_latency_ai": {
+      "count": 0,
+      "median_sec": null,
+      "mean_sec": null,
+      "p10_sec": null
+    },
+    "reply_latency_human": {
+      "count": 0,
+      "median_sec": null,
+      "mean_sec": null,
+      "p10_sec": null
+    },
+    "inter_reply_cadence": {
+      "sample_count": 0,
+      "min_sec": null,
+      "median_sec": null,
+      "std_sec": null
+    },
+    "suspected_burst_count": 0,
+    "suspected_burst_posts": [],
+    "top_repeat_commenters": []
+  }
+}
